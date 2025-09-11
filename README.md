@@ -24,3 +24,5 @@ It serves as a foundation for learning token mechanics without the complexity of
 - Implement **staking and rewards system**.  
 - Build a **frontend DApp** for easy interaction.  
 - Extend to a **testnet deployment** (Goerli, Sepolia).  
+
+<img width="1907" height="931" alt="Screenshot 2025-09-10 142157" src="https://github.com/user-attachments/assets/5534201f-4bdb-4f7a-beef-e04b3632961c" />
